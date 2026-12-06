@@ -3,6 +3,9 @@ layout: post
 title: Python's Decorators
 author: Lukasz Ciesluk
 permalink: "/python-decorators/"
+related:
+  - "/python-garbage-collection/"
+  - "/streamlit-python-data-app/"
 tags: [python]
 description: "Complete guide to Python decorators: basic usage, decorators with parameters, class-based decorators, and using @wraps for metadata preservation."
 ---

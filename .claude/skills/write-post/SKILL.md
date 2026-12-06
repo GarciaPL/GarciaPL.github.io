@@ -67,6 +67,25 @@ description: "<SEO description, 1-2 sentences, under 160 characters.>"
 
 No `date:` field — the filename carries the date.
 
+### Related posts
+
+`_layouts/post.html` shows a "Related Posts" block at the bottom of a post only when its front matter has a `related:` list of permalinks. Titles and descriptions are pulled from the linked posts; permalinks that match no published post are skipped.
+
+```yaml
+permalink: "/<slug>/"
+related:
+  - "/other-post-slug/"
+  - "/another-post-slug/"
+```
+
+Rules:
+
+- **Propose, don't add.** Read the existing posts in `_posts/` (titles, tags, descriptions) and suggest 2-4 specific related posts, with a one-line reason for each. Add `related:` only after the user approves the list; the user may remove some or want none at all.
+- **Never pick by tag.** Sharing a tag is not enough (e.g. LibreOffice Fixer is tagged `finance` but must not link to private markets posts). Pair by actual topic and reader intent.
+- **Respect opt-outs.** Some posts deliberately have no `related:` list (e.g. LibreOffice Fixer, Sensitive Data Guard, Famly bulk photo download, Custom Domain on GitHub Pages Using Spaceship). Don't add one to them, and don't add the new post to them, unless the user asks.
+- **Backlinks need approval too.** If it makes sense for existing posts to link to the new one, list which posts and ask before editing their front matter.
+- **eFront series.** A new post in the eFront series (slug starts with `efront-`) gets every other eFront post in its `related:` list, and the new post's permalink is added to the `related:` list of every existing eFront post. The posts that link to the whole series (currently Private Credit and CalPERS Private Equity RAG) also get the new post. Mention these edits to the user when confirming.
+
 ### SEO checklist
 
 Apply these before writing the post body:
@@ -109,6 +128,6 @@ Match the tone and structure of existing posts:
 
 ## Step 5: Write the file
 
-Write the complete post to `_posts/YYYY-MM-DD-<slug>.md`. If a new tag was agreed upon, also write `tag/<tagname>.md`.
+Write the complete post to `_posts/YYYY-MM-DD-<slug>.md`. If a new tag was agreed upon, also write `tag/<tagname>.md`. If related links were approved, include the `related:` list and apply any approved backlinks to other posts.
 
 Confirm to the user what was created and the URL it will be available at (e.g., `https://www.whoishiring.dev/<slug>/`).

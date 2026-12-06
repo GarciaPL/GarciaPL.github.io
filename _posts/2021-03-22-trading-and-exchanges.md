@@ -3,6 +3,10 @@ layout: post
 title: Trading and Exchanges - Market Microstructure for Practitioners
 author: Lukasz Ciesluk
 permalink: "/trading-and-exchanges/"
+related:
+  - "/consolidated-tape-provider/"
+  - "/investopedia-dark-pool/"
+  - "/kdb-workshop-from-kx/"
 tags: finance
 description: "Book review of Trading and Exchanges by Larry Harris - essential reading for understanding financial markets, speculators, and liquidity suppliers."
 ---

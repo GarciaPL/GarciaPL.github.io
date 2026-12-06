@@ -3,6 +3,11 @@ layout: post
 title: Dry Powder
 author: Lukasz Ciesluk
 permalink: "/dry-powder/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/private-credit/"
+  - "/efront-distribution-waterfall-carried-interest/"
 tags: [private-markets]
 description: "Dry Powder - uninvested committed capital and why it matters."
 ---

@@ -3,6 +3,10 @@ layout: post
 title: Kdb workshop from Kx
 author: Lukasz Ciesluk
 permalink: "/kdb-workshop-from-kx/"
+related:
+  - "/julia-lang/"
+  - "/zero-lock-execution/"
+  - "/trading-and-exchanges/"
 tags: [kdb, finance]
 description: "Experience from Kx workshop covering Kdb+ database, q programming language, and why it's valuable for high-frequency trading."
 ---

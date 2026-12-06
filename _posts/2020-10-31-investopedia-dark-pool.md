@@ -3,6 +3,9 @@ layout:     post
 title:      Investopedia - Dark Pool
 author:		Lukasz Ciesluk
 permalink:  /investopedia-dark-pool/
+related:
+  - "/trading-and-exchanges/"
+  - "/consolidated-tape-provider/"
 tags:		finance
 description: "Discussion about dark pools in finance and a correction to Investopedia regarding Citigroup's CitiCross ATS closure."
 ---

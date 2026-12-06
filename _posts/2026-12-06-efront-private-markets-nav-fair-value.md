@@ -3,6 +3,12 @@ layout: post
 title: How NAV Is Set in Private Markets
 author: Lukasz Ciesluk
 permalink: "/efront-private-markets-nav-fair-value/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 tags: [private-markets, finance]
 description: "How GPs estimate fair value and NAV each quarter under ASC 820 and IFRS 13, why reported values lag, and why smoothing understates volatility."
 ---

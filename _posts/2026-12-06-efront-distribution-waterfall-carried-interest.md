@@ -3,6 +3,12 @@ layout: post
 title: Distribution Waterfalls and Carried Interest
 author: Lukasz Ciesluk
 permalink: "/efront-distribution-waterfall-carried-interest/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 tags: [private-markets, finance]
 description: "How a distribution waterfall splits fund proceeds between LPs and the GP: return of capital, hurdle, catch-up and carry, with a European vs American example."
 ---

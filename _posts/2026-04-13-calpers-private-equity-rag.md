@@ -3,6 +3,13 @@ layout: post
 title: CalPERS Private Equity RAG
 author: Lukasz Ciesluk
 permalink: "/calpers-private-equity-rag/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 tags: [ai, private-markets, finance]
 description: "Building a Retrieval-Augmented Generation system to query CalPERS Private Equity portfolio data."
 ---

@@ -3,6 +3,9 @@ layout: post
 title: Python Garbage Collection
 author: Lukasz Ciesluk
 permalink: "/python-garbage-collection/"
+related:
+  - "/python-decorators/"
+  - "/julia-lang/"
 tags: [python]
 description: "Learn how CPython manages memory using reference counting and generational garbage collection to detect circular references."
 ---

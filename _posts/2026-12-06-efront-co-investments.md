@@ -3,6 +3,12 @@ layout: post
 title: Co-Investments in Private Markets
 author: Lukasz Ciesluk
 permalink: "/efront-co-investments/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/dry-powder/"
 tags: [private-markets, finance]
 description: "Private equity co-investments: how LPs invest alongside the GP at low or no fees, and the trade-off against adverse selection and fast decisions."
 ---

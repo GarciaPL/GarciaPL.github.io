@@ -3,6 +3,10 @@ layout: post
 title: Consolidated Tape Provider (CTP)
 author: Lukasz Ciesluk
 permalink: "/consolidated-tape-provider/"
+related:
+  - "/trading-and-exchanges/"
+  - "/investopedia-dark-pool/"
+  - "/zero-lock-execution/"
 tags: [trading]
 description: "Understanding the UK's Consolidated Tape Provider framework for bond market data aggregation, transparency, and impact on market participants."
 ---

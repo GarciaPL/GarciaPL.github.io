@@ -4,6 +4,10 @@ title: Zero Lock Execution
 date: 2026-05-27
 author: Lukasz Ciesluk
 permalink: "/zero-lock-execution/"
+related:
+  - "/kdb-workshop-from-kx/"
+  - "/java-integer-cache/"
+  - "/consolidated-tape-provider/"
 tags: [programming, java, trading]
 description: "Zero lock execution achieves thread safety without synchronized blocks or ReentrantLock, eliminating contention and reducing latency in concurrent systems."
 ---

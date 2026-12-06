@@ -6,6 +6,13 @@ tags: [finance, private-markets]
 description: "Private credit explained: its role in private markets, key strategies, investor draws, and risks like illiquidity and NAV opacity."
 author: Lukasz Ciesluk
 permalink: /private-credit/
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-gp-lp-reporting/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 ---
 
 Private credit is going through a challenging period as a segment of private markets. My intention is not to dive into this issue itself, but rather take this opportunity to highlight what private credit is in general, so let's start with a definition.

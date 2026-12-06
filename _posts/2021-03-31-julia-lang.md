@@ -3,6 +3,9 @@ layout: post
 title: Julia Lang
 author: Lukasz Ciesluk
 permalink: "/julia-lang/"
+related:
+  - "/python-garbage-collection/"
+  - "/kdb-workshop-from-kx/"
 tags: [julia, programming]
 description: "Introduction to Julia programming language, its JIT compilation, performance benefits over Python, and why finance companies like BlackRock use it."
 ---

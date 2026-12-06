@@ -3,6 +3,12 @@ layout: post
 title: GP to LP Reporting
 author: Lukasz Ciesluk
 permalink: "/efront-gp-lp-reporting/"
+related:
+  - "/efront-insight-private-markets/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 tags: [private-markets, finance]
 description: "How GPs report to LPs: quarterly and annual reports, capital call and distribution notices, and the ILPA templates that aim to standardise them."
 ---

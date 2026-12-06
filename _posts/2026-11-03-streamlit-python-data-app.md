@@ -3,6 +3,9 @@ layout: post
 title: "Streamlit: Build a Python Data App with CSV"
 author: Lukasz Ciesluk
 permalink: "/streamlit-python-data-app/"
+related:
+  - "/python-decorators/"
+  - "/python-garbage-collection/"
 tags: [python, programming]
 description: "Build an interactive Streamlit data app in pure Python: load a CSV, add filters, KPI cards, charts, tabs and a CSV download."
 ---

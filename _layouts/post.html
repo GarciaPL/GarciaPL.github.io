@@ -30,6 +30,21 @@ layout: default
   {% include post_footer.html %}
 {% endif %}
 
+{% if page.related %}
+  <h3 class="related-post-title">{{ site.text.post.related_posts | default: "Related Posts" }}</h3>
+  {% for related_url in page.related %}
+    {% assign related_post = site.posts | where: "url", related_url | first %}
+    {% if related_post %}
+      <div class="post ml2">
+        <a href="{{ related_post.url | relative_url }}" class="post-link">
+          <h4 class="post-title">{{ related_post.title }}</h4>
+          <p class="post-summary">{{ related_post.description }}</p>
+        </a>
+      </div>
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
 {% if site.disqus_shortname %}
   <div id="disqus_thread"></div>
   <script type="text/javascript">

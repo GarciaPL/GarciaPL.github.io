@@ -3,6 +3,12 @@ layout: post
 title: eFront Insight
 author: Lukasz Ciesluk
 permalink: "/efront-insight-private-markets/"
+related:
+  - "/efront-gp-lp-reporting/"
+  - "/efront-private-markets-nav-fair-value/"
+  - "/efront-distribution-waterfall-carried-interest/"
+  - "/efront-co-investments/"
+  - "/dry-powder/"
 tags: [finance, private-markets]
 description: "eFront Insight explained: BlackRock's private markets platform for fund research, manager due diligence and portfolio monitoring."
 ---
